@@ -1,5 +1,5 @@
 Welcome to the Jolup wiki!https://github.com/Leenima/Jolup/wiki/_new
----------------------------------------
+==================================
 ㅁㄴㅇㄹ
 ㅁㄴㅇㄹ
 ㅁㄴㅇㄹ
@@ -9,7 +9,7 @@ Welcome to the Jolup wiki!https://github.com/Leenima/Jolup/wiki/_new
 ㅁㄴㅇㄹ
 ㅁㄴㅇㄹ
 ㅁㄴㅇㄹ
-------------------------------
+===================================
 
 [21.05.03]
 
